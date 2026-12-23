@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Alioune Badara Diouf</title>
+<meta name="claude:search" content="Portfolio of Alioune Badara Diouf, AI and R&amp;D engineer: computer vision, LLM agents and lab instruments. Shows projects with demo videos, career, skills and publications on a turquoise and white page. Also: personal website, CV, resume.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Portfolio of Alioune Badara Diouf, AI and R&amp;D engineer: computer vision, LLM agents and lab instruments.">
+<meta property="og:title" content="Alioune Badara Diouf"><meta property="og:description" content="Portfolio of Alioune Badara Diouf, AI and R&amp;D engineer: computer vision, LLM agents and lab instruments.">
+<meta property="og:image" content="https://aliounediouf.github.io/media/aquant-device.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2308231f'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23ffe836' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23ffe836'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Main"><div class="in">
+  <a href="#top">Alioune Badara Diouf</a>
+  <a href="#projects">Projects</a>
+  <a href="#career">Career</a>
+  <a href="#research">Research</a>
+  <a href="#contact">Contact</a>
+  <a href="fr.html" lang="fr" hreflang="fr">Français</a>
+</div></nav>
+
+<header class="band teal hero" id="top"><div class="in">
+  <div>
+    <h1>I build AI that works at the lab bench</h1>
+    <p>I’m Alioune, an AI and R&amp;D engineer with a PhD in robotics. I train vision models, put them inside real instruments, and connect them to LLM agents that people use every day.</p>
+    <div class="go"><a href="#projects">See my projects</a><a href="cv-en.pdf">Download my CV</a></div>
+  </div>
+  <figure>
+    <video src="media/injection.mp4" poster="media/injection.jpg" width="460" height="436" autoplay muted loop playsinline controls aria-label="Robotic injection run"></video>
+    <figcaption>What my injection robot sees: each yellow target is a zebrafish embryo, about 1 mm wide, and the needle comes in from the right.</figcaption>
+  </figure>
+</div></header>
+
+<main>
+<section class="band" id="projects"><div class="in">
+  <h2>Projects</h2>
+    <article class="feat">
+      <div class="pic"><video src="media/aquant.mp4" poster="media/aquant.jpg" muted loop playsinline controls preload="none" aria-label="AQUANT counting rotifers live"></video></div>
+      <div class="txt">
+        <h3>AQUANT, a rotifer counter</h3>
+        <p class="fig">97.6% mAP on the validation set, running on a Raspberry Pi 5.</p>
+        <p>A benchtop instrument that replaces counting under the microscope. It scans the sample, focuses by itself, tells egg-bearing rotifers from the others and gives the concentration, with no internet connection. Built for Planktovie (Marseille), which sells it.</p>
+        <p class="tech">RF-DETR, YOLOX, ONNX Runtime int8, Flask, SQLite, Raspberry Pi 5</p>
+        <p><a href="https://github.com/AliouneDiouf/aquant-rotifer-counter">See it on GitHub</a> &nbsp; <a href="https://www.planktovie.biz/shop/aquant">Product page</a></p>
+      </div>
+    </article>
+    <article class="feat flip">
+      <div class="pic"><video src="media/eggsight.mp4" poster="media/eggsight.jpg" muted loop playsinline controls preload="none" aria-label="EggSight analysing a batch of eggs"></video></div>
+      <div class="txt">
+        <h3>EggSight, an agent that counts eggs</h3>
+        <p class="fig">A batch in under 15 seconds, against 20 to 30 minutes by hand.</p>
+        <p>My vision model counts live and dead zebrafish eggs; a LangGraph agent runs the batch, stops to ask a person about doubtful images only, then writes the report and compares batches. The zebrafish facility team at IBPS uses it every day.</p>
+        <p class="tech">LangGraph, YOLO11, Streamlit, SQLite</p>
+        <p><a href="https://github.com/AliouneDiouf/eggsight">See it on GitHub</a></p>
+      </div>
+    </article>
+    <article class="feat">
+      <div class="pic"><div class="pair"><img src="media/bench.jpg" alt="The injection bench" loading="lazy" width="1000" height="1021"><video src="media/fluorescence.mp4" poster="media/fluorescence.jpg" muted loop playsinline controls preload="none" aria-label="Fluorescent tracer in injected embryos"></video></div></div>
+      <div class="txt">
+        <h3>Robotic microinjection of embryos</h3>
+        <p class="fig">The robot sees the contact instead of feeling it.</p>
+        <p>It picks the viable embryos, aligns the glass micropipette, detects contact from the image alone and injects, one embryo after another. The green glow is the tracer inside injected embryos. Samples and injection solutions prepared by Louis Enee-Ratinier (IBPS).</p>
+        <p class="tech">YOLO segmentation, PyQt5, Basler camera, Arduino</p>
+        <p><a href="https://github.com/AliouneDiouf/AutomatedInjectionOfZebrafishEmbryos">See it on GitHub</a></p>
+      </div>
+    </article>
+</div></section>
+
+<section class="band deep"><div class="in">
+  <h2>More projects</h2>
+  <div class="grid">
+      <article>
+        <div class="pic"><video src="media/sorting.mp4" poster="media/sorting.jpg" muted loop playsinline controls preload="none" aria-label="Embryos in the sorting chip"></video></div>
+        <div class="txt"><h3>On-chip embryo sorting</h3><p>Embryos flow through a microfluidic chip; the model reads their stage and the pumps send each one to the right outlet. Published in Scientific Reports.</p><p class="tech">YOLOv8, OpenCV, microfluidics, Arduino</p><p><a href="https://github.com/AliouneDiouf/On_Chip_Sorting_Zebrafish_Embryos">See it on GitHub</a></p></div>
+      </article>
+      <article>
+        <div class="pic"><video src="media/askthedocs.mp4" poster="media/askthedocs.jpg" muted loop playsinline controls preload="none" aria-label="AskTheDocs answering a question"></video></div>
+        <div class="txt"><h3>AskTheDocs</h3><p>Give it the address of a documentation site: it indexes the pages, then answers questions and cites its sources. Tested on the LangChain and Stripe docs.</p><p class="tech">LangChain, RAG, Pinecone, OpenAI, Streamlit</p><p><a href="https://github.com/AliouneDiouf/ask-the-docs">See it on GitHub</a></p></div>
+      </article>
+      <article>
+        <div class="pic"><div class="num"><b>85.6%</b>correct on 167 exam questions kept aside for testing</div></div>
+        <div class="txt"><h3>Civic Exam Assistant</h3><p>Helps people prepare for the French civic exam. It answers only from the official booklet, refuses anything outside it, and has a quiz mode.</p><p class="tech">Guardrails, LLM-as-a-judge evaluation</p><p><a href="https://github.com/AliouneDiouf/agentic-ai-learning/tree/main/projects/civic-exam-assistant">See it on GitHub</a></p></div>
+      </article>
+      <article>
+        <div class="pic"><video src="media/myocoach.mp4" poster="media/myocoach.jpg" muted loop playsinline controls preload="none" aria-label="The MyoCoach web app"></video></div>
+        <div class="txt"><h3>MyoCoach</h3><p>Upper-limb amputees train their muscles with games before getting a myoelectric prosthesis. A second version of the open-source Orthopus project, rebuilt to run from any phone.</p><p class="tech">EMG, Arduino, Raspberry Pi, Flask</p><p><a href="https://github.com/AliouneDiouf/MyoCoach">See it on GitHub</a></p></div>
+      </article>
+  </div>
+  <ul class="more"><li><span><b>zebra-vision-mcp</b></span><span>An MCP server that lets Claude use my vision models: technicians ask for a count or a measurement in plain language.</span></li><li><span><a href="https://github.com/AliouneDiouf/digital-twin">Digital Twin</a></span><span>An agent that answers questions about my career and notifies me when it can’t.</span></li><li><span><a href="https://github.com/AliouneDiouf/agentic-ai-learning/tree/main/projects/ai-act-rag">AI Act RAG</a></span><span>Questions about the EU AI Act, answered with page numbers.</span></li><li><span><a href="https://github.com/AliouneDiouf/zebappdetect">ZebAppDetect</a></span><span>A 2023 web app that classifies embryo stages; the start of the on-chip sorting work.</span></li></ul>
+</div></section>
+
+<section class="band teal" id="career"><div class="in">
+  <h2>Career</h2>
+  <div class="jobs"><div class="job"><div>May 2025 to today</div><div><h3>Postdoctoral R&amp;D engineer, AI and autonomous systems</h3><p>ISIR, Sorbonne Université, Paris</p><ul><li>Built EggSight and zebra-vision-mcp, used by lab technicians with no programming background.</li><li>Develops ROTOPISCE, a robotic platform guided by vision, from the state machine to the operator interface.</li><li>Supervised 4 interns in AI, software and mechanics; teaches at Sorbonne Université.</li></ul></div></div><div class="job"><div>2025 to today</div><div><h3>Software and AI designer of AQUANT</h3><p>For Planktovie, Marseille</p><ul><li>Audited the existing code, then rebuilt it as a maintainable application.</li><li>Compared detection models and deployment formats, and chose from measurements.</li><li>Installed the device at the client’s site and trained its users.</li></ul></div></div><div class="job"><div>2024 to May 2025</div><div><h3>Research engineer, technology transfer</h3><p>ISIR, Sorbonne Université, Paris</p><ul><li>Took embryo sorting from a research result towards an industrial demonstrator (pre-maturation project, with SATT Lutech).</li><li>Ran the market study and talked to laboratories and companies, within the MyStartup programme.</li></ul></div></div><div class="job"><div>Dec. 2021 to 2024</div><div><h3>PhD researcher, deep learning for vision</h3><p>Sorbonne Université, Università di Brescia, CNR Milano</p><ul><li>Thesis: <a href="https://iris.unibs.it/retrieve/152c712a-7b72-40e6-af7f-984e3eb792f4/Thesis_ABDIOUF%20%2814%29_compressed.pdf" style="color:inherit">Robotic manipulation and characterization of biological micro-samples</a>.</li></ul></div></div><div class="job"><div>2019 – 2021</div><div><h3>Master’s degree in mechatronic systems</h3><p>Sorbonne Université, with honours (mention Bien)</p></div></div><div class="job"><div>2015 – 2019</div><div><h3>Engineering degree in electrical engineering</h3><p>École Supérieure Polytechnique, Dakar</p></div></div></div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Skills</h2>
+  <dl class="skills"><div><dt>LLM agents</dt><dd>LangGraph, LangChain, LangSmith, MCP, OpenAI Agents SDK, CrewAI, Azure OpenAI, AWS Bedrock</dd></div><div><dt>Retrieval and evaluation</dt><dd>Pinecone, Chroma, cited answers, guardrails, held-out test sets, LLM-as-a-judge</dd></div><div><dt>Computer vision</dt><dd>PyTorch, OpenCV, YOLO, RF-DETR, detection, segmentation, tracking</dd></div><div><dt>On-device AI</dt><dd>ONNX Runtime, int8 quantisation, TensorFlow Lite, Raspberry Pi 5, ESP32-S3</dd></div><div><dt>Hardware and robotics</dt><dd>Arduino, Basler cameras, ROS, SolidWorks, KiCad, 3D printing, microfluidics</dd></div><div><dt>Software</dt><dd>Python, C, C++, SQL, Bash, Flask, Streamlit, PyQt5, SQLite, Linux, Git</dd></div></dl>
+</div></section>
+
+<section class="band deep" id="research"><div class="in">
+  <h2>Research</h2>
+  <div class="pubs">
+    <figure><img src="media/award.jpg" alt="Best Student Paper Award, IEEE MARSS 2023" loading="lazy" width="900" height="746">
+    <figcaption>Best Student Paper Award, IEEE MARSS 2023, Abu Dhabi.</figcaption></figure>
+    <ol><li><a href="https://doi.org/10.1038/s41598-025-17946-7">Combining deep learning and microfluidics for fast and noninvasive sorting of zebrafish embryo</a><span>Scientific Reports, 2025</span></li><li><a href="https://hal.sorbonne-universite.fr/hal-05380414">Rotiferometer – an automated system for quantification of rotifer cultures</a><span>Aquacultural Engineering, 2025</span></li><li><a href="https://doi.org/10.1007/s12213-024-00167-y">Robotic sorting of zebrafish embryos</a><span>Journal of Micro and Bio Robotics, 2024</span></li><li><a href="https://hal.sorbonne-universite.fr/hal-04228447">Automatic sorting of zebrafish embryos using deep learning</a><span>IEEE MARSS 2023, Best Student Paper Award</span></li><li><a href="https://hal.science/hal-03545898">A robotic in-hand manipulation dictionary based on human data</a><span>IEEE ICAR 2021</span></li></ol>
+  </div>
+</div></section>
+</main>
+
+<footer class="band teal contact" id="contact"><div class="in">
+  <h2>Let’s talk</h2>
+  <p>About vision on devices, lab automation or LLM agents, in French or in English.</p>
+  <a class="mail" href="mailto:badaradiouf101@gmail.com">badaradiouf101@gmail.com</a>
+  <div class="go"><a href="https://www.linkedin.com/in/alioune-badara-diouf-019036120">LinkedIn</a><a href="https://github.com/AliouneDiouf">GitHub</a><a href="cv-en.pdf">Download my CV</a></div>
+</div></footer>
+
+<script>
+{
+  // Les vidéos ne jouent que lorsqu'elles sont visibles, et jamais si le visiteur a demandé moins d'animations.
+  const vids = document.querySelectorAll('video');
+  if (matchMedia('(prefers-reduced-motion:reduce)').matches) vids.forEach(v => { v.autoplay = false; v.pause(); });
+  else {
+    const seen = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause()), { threshold: .35 });
+    vids.forEach(v => seen.observe(v));
+  }
+}
+</script>
+</body>
+</html>
